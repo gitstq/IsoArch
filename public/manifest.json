@@ -1,0 +1,17 @@
+{
+  "name": "IsoArch",
+  "short_name": "IsoArch",
+  "description": "Isometric Infrastructure Architecture Diagram Drawing Tool",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#1e293b",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
